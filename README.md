@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0073-set-matrix-zeroes) |
+| [0215-kth-largest-element-in-an-array](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0498-diagonal-traverse](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0498-diagonal-traverse) |
 | [0867-transpose-matrix](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0867-transpose-matrix) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/2251-number-of-flowers-in-full-bloom) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/2251-number-of-flowers-in-full-bloom) |
 ## Prefix Sum
 |  |
@@ -63,4 +65,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0045-jump-game-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->

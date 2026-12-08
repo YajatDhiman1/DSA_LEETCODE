@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0215-kth-largest-element-in-an-array](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0283-move-zeroes](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0283-move-zeroes) |
 | [0498-diagonal-traverse](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0498-diagonal-traverse) |
 | [0692-top-k-frequent-words](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0867-transpose-matrix](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0867-transpose-matrix) |
@@ -130,4 +131,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->

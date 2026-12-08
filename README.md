@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0015-3sum) |
 | [0045-jump-game-ii](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0048-rotate-image) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0045-jump-game-ii) |
 ## Divide and Conquer
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0283-move-zeroes) |

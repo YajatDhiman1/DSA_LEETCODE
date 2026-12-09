@@ -18,12 +18,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0867-transpose-matrix](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0867-transpose-matrix) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0692-top-k-frequent-words](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Binary Search
 |  |
 | ------- |
@@ -135,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/0283-move-zeroes) |
+## Sliding Window
+|  |
+| ------- |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/YajatDhiman1/DSA_LEETCODE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 <!---LeetCode Topics End-->
